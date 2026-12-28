@@ -7,6 +7,8 @@ English | [简体中文](README.zh-CN.md)
 A lightweight replacement for `mstsc.exe` with tabs and a session list. Written in Rust on plain Win32;
 the RDP part is `mstscax.dll`, the control that comes with Windows and that `mstsc.exe` uses too.
 
+<img src="docs/screenshot.png" alt="The session list of tabtsc" width="775">
+
 ## Usage
 
     cargo build --release

@@ -7,6 +7,8 @@
 用来代替 `mstsc.exe` 的轻量客户端，带标签页和会话列表。用 Rust 和纯 Win32 编写；RDP 部分使用 Windows
 自带的 `mstscax.dll` 控件，`mstsc.exe` 用的也是它。
 
+<img src="docs/screenshot.png" alt="tabtsc 的会话列表" width="775">
+
 ## 使用
 
     cargo build --release
