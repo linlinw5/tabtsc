@@ -8,6 +8,7 @@ fn main() {
     println!("cargo:rustc-env=COPYRIGHT={copyright}");
 
     println!("cargo:rerun-if-changed=build.rs");
+    println!("cargo:rerun-if-changed=Cargo.toml");
     println!("cargo:rerun-if-changed=res/app.ico");
     println!("cargo:rerun-if-changed=res/app.rc");
     let icon = std::path::absolute("res/app.ico").unwrap();
